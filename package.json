@@ -1,6 +1,6 @@
 {
   "name": "motion-kit-css",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Small CSS-only collection of text, border and button motion effects.",
   "keywords": [
     "css",
@@ -20,7 +20,7 @@
     "type": "git",
     "url": "git+https://github.com/zeynepbass/motion-kit.git"
   },
-  "homepage": "https://www.zeynepbas.dev/npm",
+  "homepage": "https://www.zeynepbas.codes/npm",
   "bugs": "https://github.com/zeynepbass/motion-kit/issues",
   "type": "module",
   "files": [
